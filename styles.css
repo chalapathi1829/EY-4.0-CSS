@@ -1,0 +1,12 @@
+img{
+    padding-left: 25px;
+    padding-right: 25px;
+    padding-top: 25px;
+}
+.card{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    padding-top: 90px;
+}
